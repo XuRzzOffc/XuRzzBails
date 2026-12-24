@@ -1,6 +1,8 @@
 # <div align='center'>Baileys - Typescript/Javascript WhatsApp Or Telegram Web API XuRzzOffc</div>
 
-<img src="https://files.catbox.moe/i497x5.jpg" width="180" alt="XuRzzOffc"/>
+<p align="center">
+  <img src="https://files.catbox.moe/i497x5.jpg" width="180" alt="XuRzzOffc"/>
+</p>
 
 <div align='center'>
 
